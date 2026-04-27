@@ -23,7 +23,7 @@ public class UsuarioController {
     }
 
     @GetMapping("/{id}")
-    public Usuario obtenerUsuarioPorId(@PathVariable Long id){
+    public Usuario obtenerUsuarioPorId(@PathVariable Integer id){
         return usuarioService.getUsuarioById(id);
     }
 

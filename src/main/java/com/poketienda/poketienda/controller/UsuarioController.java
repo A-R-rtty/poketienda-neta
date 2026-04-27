@@ -20,8 +20,11 @@ public class UsuarioController {
     public List<Usuario> listarUsuarios(){
         return usuarioService.getUsuarios();
     }
+
+    @GetMapping("/{id}")
+    public Usuario obtenerUsuarioPorId(@PathVariable Long id){
+        return usuarioService.getUsuarioById(id);
+    }
+
     
-
-
-
 }
